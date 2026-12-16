@@ -7,6 +7,8 @@ import Login from "./pages/Login";
 import CreateAccount from "./pages/CreateAccount"
 import NoPage from "./pages/NoPage";
 import Account from "./pages/Account";
+import OasisGP from "./pages/OasisGP";
+import OasisGPPrivacy from "./pages/OasisGPPrivacy";
 import "bootstrap/dist/css/bootstrap.min.css";
 
 
@@ -22,6 +24,8 @@ function App() {
           <Route path = "/login" element = {<Login/>} exact/>
           <Route path = "/createaccount" element = {<CreateAccount/>} exact/>
           <Route path = "/account" element = {<Account/>} exact/>
+          <Route path = "/oasisgp" element = {<OasisGP/>} exact/>
+          <Route path = "/oasisgp/privacy" element = {<OasisGPPrivacy/>} exact/>
           <Route path = "*" element = {<NoPage/>} exact/>
         </Routes>
         </Router>    
